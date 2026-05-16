@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Top secret images
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.411
+
+# Dev files
+.vscode/
+.python-version

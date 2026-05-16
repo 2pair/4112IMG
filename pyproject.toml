@@ -1,0 +1,15 @@
+[project]
+name = "fouroneone2img"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pillow>=12.2.0",
+]
+
+[project.scripts]
+fouroneone2img = "fouroneone2img.main:main"
+
+[tool.uv]
+package = true
